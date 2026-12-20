@@ -9,9 +9,10 @@ ICM (Interpretable Context Methodology) replaces orchestration code with structu
 
 ## What it does
 
-Two modes:
+Three modes:
 
 - **Build**: extracts the structure already present in how you describe your work (the stages, the checks, what's stable vs. per-run), picks a form, and scaffolds the smallest workspace that carries it.
+- **Review**: measures an existing repo or folder against the invariants, confirms each hit by hand, walks it cold on real recent tasks, and writes one report. Read-only; the subject's own evidence about what its agents need outranks the method's defaults.
 - **Restructure**: audits an existing folder, classifies every file (catalog / contract / factory / product / dead), finds what points at each one, proposes a migration map for approval, then migrates and validates.
 
 Every ICM is built from three primitives: a **sequence** (numbered steps, each one's output the next one's input), a **shelf** (a folder of same-shaped files), and a **catalog** (a small file that points down). The forms are recipes over them: **Pipeline**, **Record library**, **Knowledge bundle** (including one built from transcripts and research, with every quote checked against its source), **Context map**, and **System map**. They nest.
@@ -43,6 +44,6 @@ Then ask your agent to "ICM this", "structure this for agents", or "build me a w
 - `SKILL.md`: the method. Load it first; it routes to the rest.
 - `references/`: the detail, read only when a step needs it.
 - `assets/templates/`: blank starters a workspace copies.
-- `scripts/`: optional standard-library Python 3 that a workspace copies into `_tools/`. They check that links and input paths resolve, draw a workspace (or several) as one interactive graph, generate indexes, and check quotes against their sources. An agent without a shell can skip them.
+- `scripts/`: optional standard-library Python 3 that a workspace copies into `_tools/`. They check that links and input paths resolve, draw a workspace (or several) as one interactive graph, generate indexes, check quotes against their sources, and measure a tree for a review. An agent without a shell can skip them.
 
 MIT licensed, like the protocol it serves.
